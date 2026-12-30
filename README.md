@@ -3,6 +3,7 @@
 ![OpenCV](https://img.shields.io/badge/OpenCV-4.8%2B-5C3EE8?logo=opencv&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-00C853?logo=github)](https://tanayprobo.github.io/cv-red-light-green-light/)
 
 > **Webcam motion-freeze survival game with dynamic state transitions and motion meter.**
 
@@ -13,6 +14,13 @@ Category: **Interactive Games & Gesture Apps**
 - Alternates between GREEN (move freely) and RED (freeze!) phases
 - Real-time frame-difference motion gauge vs threshold
 - Automatic violation counter and visual alarm vignette
+
+
+## Live Web Deployment
+
+Run directly in your browser (webcam, image upload, or built-in animated demo — zero install):
+
+👉 **https://tanayprobo.github.io/cv-red-light-green-light/**
 
 ## Installation
 
